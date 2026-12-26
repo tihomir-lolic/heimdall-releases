@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Something private, or about your account
+    url: https://heimdallagents.com/contact
+    about: Write to us. Only we read it.
+  - name: Questions and answers
+    url: https://heimdallagents.com/questions
+    about: What it works with, what it costs and what leaves your computer.

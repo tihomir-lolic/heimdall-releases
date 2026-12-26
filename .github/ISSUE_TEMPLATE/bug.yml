@@ -1,0 +1,42 @@
+name: Something does not work
+description: Tell us what went wrong in Heimdall.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Please leave out prompts, code, tokens and company names, also in screenshots. For anything private, write to support@heimdallagents.com.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Heimdall's version
+      placeholder: "1.0.43"
+    validations:
+      required: true
+  - type: dropdown
+    id: computer
+    attributes:
+      label: Your computer
+      options:
+        - Mac, Apple silicon
+        - Mac, Intel
+        - Linux, x64
+        - Linux, arm64
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Which agent and which terminal or editor?
+      placeholder: "Claude Code in iTerm2"
+  - type: input
+    id: system
+    attributes:
+      label: Version of macOS, or your Linux distribution
